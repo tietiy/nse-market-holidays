@@ -1,0 +1,12 @@
+date,weekday,exchange,segment,pre_open_start,pre_open_end,normal_market_start,normal_market_end,timezone,source_circular,circular_date,circular_url,note
+2016-10-30,Sunday,NSE,Capital market (equity),18:15,18:23,18:30,19:30,Asia/Kolkata,NSE/CMTR/33424,2016-10-17,https://nsearchives.nseindia.in/content/circulars/CMTR33424.pdf,
+2017-10-19,Thursday,NSE,Capital market (equity),18:15,18:23,18:30,19:30,Asia/Kolkata,NSE/CMTR/35993,2017-10-04,https://nsearchives.nseindia.in/content/circulars/CMTR35993.pdf,
+2018-11-07,Wednesday,NSE,Capital market (equity),17:15,17:23,17:30,18:30,Asia/Kolkata,NSE/CMTR/39216,2018-10-23,https://nsearchives.nseindia.in/content/circulars/CMTR39216.pdf,
+2019-10-27,Sunday,NSE,Capital market (equity),18:00,18:08,18:15,19:15,Asia/Kolkata,NSE/CMTR/42483,2019-10-23,https://nsearchives.nseindia.in/content/circulars/CMTR42483.pdf,Revised timings; replaces NSE/CMTR/42403
+2020-11-14,Saturday,NSE,Capital market (equity),18:00,18:08,18:15,19:15,Asia/Kolkata,NSE/CMTR/46230,2020-11-02,https://nsearchives.nseindia.in/content/circulars/CMTR46230.pdf,
+2021-11-04,Thursday,NSE,Capital market (equity),18:00,18:08,18:15,19:15,Asia/Kolkata,NSE/CMTR/50050,2021-10-21,https://nsearchives.nseindia.in/content/circulars/CMTR50050.pdf,
+2022-10-24,Monday,NSE,Capital market (equity),18:00,18:08,18:15,19:15,Asia/Kolkata,NSE/CMTR/54023,2022-10-11,https://nsearchives.nseindia.in/content/circulars/CMTR54023.pdf,
+2023-11-12,Sunday,NSE,Capital market (equity),18:00,18:08,18:15,19:15,Asia/Kolkata,NSE/CMTR/59124,2023-10-27,https://nsearchives.nseindia.in/content/circulars/CMTR59124.pdf,
+2024-11-01,Friday,NSE,Capital market (equity),17:45,18:00,18:00,19:00,Asia/Kolkata,NSE/CMTR/64628,2024-10-19,https://nsearchives.nseindia.in/content/circulars/CMTR64628.pdf,
+2025-10-21,Tuesday,NSE,Capital market (equity),13:30,13:45,13:45,14:45,Asia/Kolkata,NSE/CMTR/70319,2025-09-22,https://nsearchives.nseindia.in/content/circulars/CMTR70319.pdf,Afternoon session
+2026-11-08,Sunday,NSE,Capital market (equity),14:05,14:20,14:20,15:15,Asia/Kolkata,NSE/CMTR/76941,2026-10-19,https://nsearchives.nseindia.in/content/circulars/CMTR76941.pdf,"Afternoon session; 15:15 is the normal-market close for securities in the closing auction session, other securities closed at 15:30"

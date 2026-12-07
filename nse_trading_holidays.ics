@@ -1,0 +1,2496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tietiy.in//NSE market holidays open data//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NSE trading holidays (tietiy open data)
+X-WR-TIMEZONE:Asia/Kolkata
+X-WR-CALDESC:NSE equity and F&O trading holidays and Muhurat sessions from 
+ NSE circulars. Compiled by Abhishek Lalwani\, tietiy.in. Not affiliated wi
+ th NSE.
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nse-holiday-2016-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160126
+DTEND;VALUE=DATE:20160127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-03-07-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160307
+DTEND;VALUE=DATE:20160308
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-03-24-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160324
+DTEND;VALUE=DATE:20160325
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-03-25-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160325
+DTEND;VALUE=DATE:20160326
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160414
+DTEND;VALUE=DATE:20160415
+SUMMARY:NSE holiday: Dr. Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-04-15-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-04-19-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160419
+DTEND;VALUE=DATE:20160420
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160501
+DTEND;VALUE=DATE:20160502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-07-06-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160706
+DTEND;VALUE=DATE:20160707
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160815
+DTEND;VALUE=DATE:20160816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-09-05-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160905
+DTEND;VALUE=DATE:20160906
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-09-13-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20160913
+DTEND;VALUE=DATE:20160914
+SUMMARY:NSE holiday: Bakri ID
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161002
+DTEND;VALUE=DATE:20161003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-10-11-dasera.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161011
+DTEND;VALUE=DATE:20161012
+SUMMARY:NSE holiday: Dasera
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-10-12-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161012
+DTEND;VALUE=DATE:20161013
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-10-30-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161030
+DTEND;VALUE=DATE:20161031
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-10-31-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161031
+DTEND;VALUE=DATE:20161101
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-11-14-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161114
+DTEND;VALUE=DATE:20161115
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2016-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20161225
+DTEND;VALUE=DATE:20161226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/31297 da
+ ted 2015-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR31297
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170126
+DTEND;VALUE=DATE:20170127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-02-24-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170224
+DTEND;VALUE=DATE:20170225
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-03-13-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170313
+DTEND;VALUE=DATE:20170314
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-04-04-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170404
+DTEND;VALUE=DATE:20170405
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-04-09-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170409
+DTEND;VALUE=DATE:20170410
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-04-14-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170414
+DTEND;VALUE=DATE:20170415
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170501
+DTEND;VALUE=DATE:20170502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-06-26-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170626
+DTEND;VALUE=DATE:20170627
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170815
+DTEND;VALUE=DATE:20170816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-08-25-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-09-02-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170902
+DTEND;VALUE=DATE:20170903
+SUMMARY:NSE holiday: Bakri ID
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-09-30-dasera.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20170930
+DTEND;VALUE=DATE:20171001
+SUMMARY:NSE holiday: Dasera
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-10-01-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20171001
+DTEND;VALUE=DATE:20171002
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-10-02-mahatama-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20171002
+DTEND;VALUE=DATE:20171003
+SUMMARY:NSE holiday: Mahatama Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-10-19-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-10-20-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20171020
+DTEND;VALUE=DATE:20171021
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-11-04-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20171104
+DTEND;VALUE=DATE:20171105
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2017-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20171225
+DTEND;VALUE=DATE:20171226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/33746 da
+ ted 2016-12-05 https://nsearchives.nseindia.in/content/circulars/CMTR33746
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180126
+DTEND;VALUE=DATE:20180127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-02-13-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180213
+DTEND;VALUE=DATE:20180214
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-03-02-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180302
+DTEND;VALUE=DATE:20180303
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-03-25-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180325
+DTEND;VALUE=DATE:20180326
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-03-29-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180329
+DTEND;VALUE=DATE:20180330
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-03-30-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180330
+DTEND;VALUE=DATE:20180331
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:NSE holiday: Dr.Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-06-16-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180616
+DTEND;VALUE=DATE:20180617
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180815
+DTEND;VALUE=DATE:20180816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-08-22-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:NSE holiday: Bakri ID
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-09-13-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180913
+DTEND;VALUE=DATE:20180914
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-09-20-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-10-02-mahatama-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20181002
+DTEND;VALUE=DATE:20181003
+SUMMARY:NSE holiday: Mahatama Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-10-18-dasera.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20181018
+DTEND;VALUE=DATE:20181019
+SUMMARY:NSE holiday: Dasera
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-11-07-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20181107
+DTEND;VALUE=DATE:20181108
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-11-08-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20181108
+DTEND;VALUE=DATE:20181109
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-11-23-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20181123
+DTEND;VALUE=DATE:20181124
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2018-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20181225
+DTEND;VALUE=DATE:20181226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/36475 da
+ ted 2017-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR36475
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-03-04-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190304
+DTEND;VALUE=DATE:20190305
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-03-21-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190321
+DTEND;VALUE=DATE:20190322
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-04-13-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190413
+DTEND;VALUE=DATE:20190414
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190414
+DTEND;VALUE=DATE:20190415
+SUMMARY:NSE holiday: Dr.Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-04-17-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-04-19-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-04-29-parliamentary-elections.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190429
+DTEND;VALUE=DATE:20190430
+SUMMARY:NSE holiday: Parliamentary Elections
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/40536 da
+ ted 2019-03-26 https://nsearchives.nseindia.in/content/circulars/CMTR40536
+ .pdf. Added after the annual list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-06-05-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190605
+DTEND;VALUE=DATE:20190606
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-08-12-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190812
+DTEND;VALUE=DATE:20190813
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190815
+DTEND;VALUE=DATE:20190816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-09-02-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190902
+DTEND;VALUE=DATE:20190903
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-09-10-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20190910
+DTEND;VALUE=DATE:20190911
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-10-08-dasera.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191008
+DTEND;VALUE=DATE:20191009
+SUMMARY:NSE holiday: Dasera
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-10-21-assembly-elections-in-maharashtra.open-data.tiet
+ iy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191021
+DTEND;VALUE=DATE:20191022
+SUMMARY:NSE holiday: Assembly Elections in Maharashtra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/MSD/42319 dat
+ ed 2019-10-07 https://nsearchives.nseindia.in/content/circulars/MSD42319.p
+ df. Added after the annual list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-10-27-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191027
+DTEND;VALUE=DATE:20191028
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-10-28-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191028
+DTEND;VALUE=DATE:20191029
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-11-12-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191112
+DTEND;VALUE=DATE:20191113
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2019-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20191225
+DTEND;VALUE=DATE:20191226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/39612 da
+ ted 2018-12-07 https://nsearchives.nseindia.in/content/circulars/CMTR39612
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200126
+DTEND;VALUE=DATE:20200127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-02-21-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200221
+DTEND;VALUE=DATE:20200222
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-03-10-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200310
+DTEND;VALUE=DATE:20200311
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-04-02-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200402
+DTEND;VALUE=DATE:20200403
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-04-06-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200406
+DTEND;VALUE=DATE:20200407
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-04-10-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200410
+DTEND;VALUE=DATE:20200411
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200414
+DTEND;VALUE=DATE:20200415
+SUMMARY:NSE holiday: Dr.Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200501
+DTEND;VALUE=DATE:20200502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-05-25-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200525
+DTEND;VALUE=DATE:20200526
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-08-01-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200801
+DTEND;VALUE=DATE:20200802
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200815
+DTEND;VALUE=DATE:20200816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-08-22-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200822
+DTEND;VALUE=DATE:20200823
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-08-30-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20200830
+DTEND;VALUE=DATE:20200831
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20201002
+DTEND;VALUE=DATE:20201003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-10-25-dasera.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20201025
+DTEND;VALUE=DATE:20201026
+SUMMARY:NSE holiday: Dasera
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-11-14-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20201114
+DTEND;VALUE=DATE:20201115
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-11-16-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20201116
+DTEND;VALUE=DATE:20201117
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-11-30-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20201130
+DTEND;VALUE=DATE:20201201
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2020-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20201225
+DTEND;VALUE=DATE:20201226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/42877 da
+ ted 2019-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR42877
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210126
+DTEND;VALUE=DATE:20210127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-03-11-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210311
+DTEND;VALUE=DATE:20210312
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-03-29-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210329
+DTEND;VALUE=DATE:20210330
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-04-02-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210402
+DTEND;VALUE=DATE:20210403
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210414
+DTEND;VALUE=DATE:20210415
+SUMMARY:NSE holiday: Dr.Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-04-21-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-04-25-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210501
+DTEND;VALUE=DATE:20210502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-05-13-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210513
+DTEND;VALUE=DATE:20210514
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-07-21-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210721
+DTEND;VALUE=DATE:20210722
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210815
+DTEND;VALUE=DATE:20210816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-08-19-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210819
+DTEND;VALUE=DATE:20210820
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-09-10-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20210910
+DTEND;VALUE=DATE:20210911
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20211002
+DTEND;VALUE=DATE:20211003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-10-15-dussehra.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20211015
+DTEND;VALUE=DATE:20211016
+SUMMARY:NSE holiday: Dussehra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-11-04-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20211104
+DTEND;VALUE=DATE:20211105
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-11-05-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-11-19-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20211119
+DTEND;VALUE=DATE:20211120
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2021-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20211225
+DTEND;VALUE=DATE:20211226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/46623 da
+ ted 2020-12-11 https://nsearchives.nseindia.in/content/circulars/CMTR46623
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220126
+DTEND;VALUE=DATE:20220127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-03-01-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-03-18-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220318
+DTEND;VALUE=DATE:20220319
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-04-10-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-04-14-dr-baba-saheb-ambedkar-jayanti-mahavir-j.open-da
+ ta.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220414
+DTEND;VALUE=DATE:20220415
+SUMMARY:NSE holiday: Dr. Baba Saheb Ambedkar Jayanti/Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-04-15-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220415
+DTEND;VALUE=DATE:20220416
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-05-03-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-07-10-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220710
+DTEND;VALUE=DATE:20220711
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-08-09-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220815
+DTEND;VALUE=DATE:20220816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-08-31-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-10-05-dussehra.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:NSE holiday: Dussehra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-10-24-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20221024
+DTEND;VALUE=DATE:20221025
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-10-26-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20221026
+DTEND;VALUE=DATE:20221027
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-11-08-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2022-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20221225
+DTEND;VALUE=DATE:20221226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/50560 da
+ ted 2021-12-10 https://nsearchives.nseindia.in/content/circulars/CMTR50560
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230126
+DTEND;VALUE=DATE:20230127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-02-18-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230218
+DTEND;VALUE=DATE:20230219
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-03-07-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230307
+DTEND;VALUE=DATE:20230308
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-03-30-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230330
+DTEND;VALUE=DATE:20230331
+SUMMARY:NSE holiday: Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-04-04-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:NSE holiday: Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-04-07-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230414
+DTEND;VALUE=DATE:20230415
+SUMMARY:NSE holiday: Dr. Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-04-22-id-ul-fitr-ramzan-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230422
+DTEND;VALUE=DATE:20230423
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramzan ID)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230501
+DTEND;VALUE=DATE:20230502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-06-29-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230629
+DTEND;VALUE=DATE:20230630
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/57285 da
+ ted 2023-06-27 https://nsearchives.nseindia.in/content/circulars/CMTR57285
+ .zip. Moved from 2023-06-28 by this circular (Maharashtra government notif
+ ication)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-07-29-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230815
+DTEND;VALUE=DATE:20230816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-09-19-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20230919
+DTEND;VALUE=DATE:20230920
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20231002
+DTEND;VALUE=DATE:20231003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-10-24-dussehra.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:NSE holiday: Dussehra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-11-12-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:NSE holiday: Diwali-Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-11-14-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20231114
+DTEND;VALUE=DATE:20231115
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-11-27-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20231127
+DTEND;VALUE=DATE:20231128
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2023-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20231225
+DTEND;VALUE=DATE:20231226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/54757 da
+ ted 2022-12-08 https://nsearchives.nseindia.in/content/circulars/CMTR54757
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-01-22-public-holiday-under-the-negotiable-inst.open-da
+ ta.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240122
+DTEND;VALUE=DATE:20240123
+SUMMARY:NSE holiday: Public holiday under the Negotiable Instruments Act (M
+ aharashtra government / RBI notification)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/60338 da
+ ted 2024-01-19 https://nsearchives.nseindia.in/content/circulars/CMTR60338
+ .zip. Added after the annual list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240126
+DTEND;VALUE=DATE:20240127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-03-08-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240308
+DTEND;VALUE=DATE:20240309
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-03-25-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240325
+DTEND;VALUE=DATE:20240326
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-03-29-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240329
+DTEND;VALUE=DATE:20240330
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-04-11-id-ul-fitr-ramadan-eid.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramadan Eid)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:NSE holiday: Dr. Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-04-17-shri-ram-navmi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240417
+DTEND;VALUE=DATE:20240418
+SUMMARY:NSE holiday: Shri Ram Navmi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-04-21-shri-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:NSE holiday: Shri Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-05-20-parliamentary-elections-in-mumbai.open-data.tiet
+ iy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240520
+DTEND;VALUE=DATE:20240521
+SUMMARY:NSE holiday: Parliamentary Elections in Mumbai
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/61518 da
+ ted 2024-04-08 https://nsearchives.nseindia.in/content/circulars/CMTR61518
+ .pdf. Added after the annual list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-06-17-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240617
+DTEND;VALUE=DATE:20240618
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-07-17-moharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240717
+DTEND;VALUE=DATE:20240718
+SUMMARY:NSE holiday: Moharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-08-15-independence-day-parsi-new-year.open-data.tietiy
+ .in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240815
+DTEND;VALUE=DATE:20240816
+SUMMARY:NSE holiday: Independence Day/Parsi New Year
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-09-07-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-10-12-dussehra.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:NSE holiday: Dussehra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-11-01-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241101
+DTEND;VALUE=DATE:20241102
+SUMMARY:NSE holiday: Diwali Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-11-02-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-11-15-gurunanak-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:NSE holiday: Gurunanak Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-11-20-assembly-elections-in-maharashtra.open-data.tiet
+ iy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:NSE holiday: Assembly Elections in Maharashtra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/64960 da
+ ted 2024-11-08 https://nsearchives.nseindia.in/content/circulars/CMTR64960
+ .pdf. Added after the annual list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2024-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20241225
+DTEND;VALUE=DATE:20241226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/59722 da
+ ted 2023-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR59722
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250126
+DTEND;VALUE=DATE:20250127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-02-26-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-03-14-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250314
+DTEND;VALUE=DATE:20250315
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-03-31-id-ul-fitr-ramadan-eid.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250331
+DTEND;VALUE=DATE:20250401
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramadan Eid)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-04-06-shri-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:NSE holiday: Shri Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-04-10-shri-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250410
+DTEND;VALUE=DATE:20250411
+SUMMARY:NSE holiday: Shri Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250414
+DTEND;VALUE=DATE:20250415
+SUMMARY:NSE holiday: Dr. Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-04-18-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250418
+DTEND;VALUE=DATE:20250419
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-06-07-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250607
+DTEND;VALUE=DATE:20250608
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-07-06-muharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250706
+DTEND;VALUE=DATE:20250707
+SUMMARY:NSE holiday: Muharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-08-27-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-10-02-mahatma-gandhi-jayanti-dussehra.open-data.tietiy
+ .in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti/Dussehra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-10-21-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:NSE holiday: Diwali Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-10-22-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251022
+DTEND;VALUE=DATE:20251023
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-11-05-prakash-gurpurb-sri-guru-nanak-dev.open-data.tie
+ tiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:NSE holiday: Prakash Gurpurb Sri Guru Nanak Dev
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2025-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20251225
+DTEND;VALUE=DATE:20251226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/65587 da
+ ted 2024-12-13 https://nsearchives.nseindia.in/content/circulars/CMTR65587
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-01-15-municipal-corporation-election-in-mahara.open-da
+ ta.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:NSE holiday: Municipal Corporation Election in Maharashtra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/72260 da
+ ted 2026-01-12 https://nsearchives.nseindia.in/content/circulars/CMTR72260
+ .pdf. Added after the annual list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-01-26-republic-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:NSE holiday: Republic Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-02-15-mahashivratri.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:NSE holiday: Mahashivratri
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-03-03-holi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:NSE holiday: Holi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-03-21-id-ul-fitr-ramadan-eid.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:NSE holiday: Id-Ul-Fitr (Ramadan Eid)
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-03-26-shri-ram-navami.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:NSE holiday: Shri Ram Navami
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-03-31-shri-mahavir-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:NSE holiday: Shri Mahavir Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-04-03-good-friday.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:NSE holiday: Good Friday
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-04-14-dr-baba-saheb-ambedkar-jayanti.open-data.tietiy.
+ in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:NSE holiday: Dr. Baba Saheb Ambedkar Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-05-01-maharashtra-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:NSE holiday: Maharashtra Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-05-28-bakri-id.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:NSE holiday: Bakri Id
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-06-26-muharram.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:NSE holiday: Muharram
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-08-15-independence-day.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:NSE holiday: Independence Day
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-09-14-ganesh-chaturthi.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:NSE holiday: Ganesh Chaturthi
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-10-02-mahatma-gandhi-jayanti.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:NSE holiday: Mahatma Gandhi Jayanti
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-10-20-dussehra.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:NSE holiday: Dussehra
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-11-08-diwali-laxmi-pujan.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:NSE holiday: Diwali Laxmi Pujan
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf. Muhurat trading session held in the evening (see muhurat_sessions.cs
+ v)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-11-10-diwali-balipratipada.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:NSE holiday: Diwali-Balipratipada
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-11-24-prakash-gurpurb-sri-guru-nanak-dev.open-data.tie
+ tiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:NSE holiday: Prakash Gurpurb Sri Guru Nanak Dev
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-holiday-2026-12-25-christmas.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:NSE holiday: Christmas
+DESCRIPTION:NSE trading holiday (equity and F&O). Source: NSE/CMTR/71775 da
+ ted 2025-12-12 https://nsearchives.nseindia.in/content/circulars/CMTR71775
+ .pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2016-10-30.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20161030T183000
+DTEND;TZID=Asia/Kolkata:20161030T193000
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:15-18:23\, normal market 18:30
+ -19:30 IST. Source: NSE/CMTR/33424 https://nsearchives.nseindia.in/content
+ /circulars/CMTR33424.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2017-10-19.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20171019T183000
+DTEND;TZID=Asia/Kolkata:20171019T193000
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:15-18:23\, normal market 18:30
+ -19:30 IST. Source: NSE/CMTR/35993 https://nsearchives.nseindia.in/content
+ /circulars/CMTR35993.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2018-11-07.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20181107T173000
+DTEND;TZID=Asia/Kolkata:20181107T183000
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 17:15-17:23\, normal market 17:30
+ -18:30 IST. Source: NSE/CMTR/39216 https://nsearchives.nseindia.in/content
+ /circulars/CMTR39216.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2019-10-27.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20191027T181500
+DTEND;TZID=Asia/Kolkata:20191027T191500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:00-18:08\, normal market 18:15
+ -19:15 IST. Source: NSE/CMTR/42483 https://nsearchives.nseindia.in/content
+ /circulars/CMTR42483.pdf. Revised timings\; replaces NSE/CMTR/42403
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2020-11-14.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20201114T181500
+DTEND;TZID=Asia/Kolkata:20201114T191500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:00-18:08\, normal market 18:15
+ -19:15 IST. Source: NSE/CMTR/46230 https://nsearchives.nseindia.in/content
+ /circulars/CMTR46230.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2021-11-04.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20211104T181500
+DTEND;TZID=Asia/Kolkata:20211104T191500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:00-18:08\, normal market 18:15
+ -19:15 IST. Source: NSE/CMTR/50050 https://nsearchives.nseindia.in/content
+ /circulars/CMTR50050.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2022-10-24.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20221024T181500
+DTEND;TZID=Asia/Kolkata:20221024T191500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:00-18:08\, normal market 18:15
+ -19:15 IST. Source: NSE/CMTR/54023 https://nsearchives.nseindia.in/content
+ /circulars/CMTR54023.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2023-11-12.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20231112T181500
+DTEND;TZID=Asia/Kolkata:20231112T191500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 18:00-18:08\, normal market 18:15
+ -19:15 IST. Source: NSE/CMTR/59124 https://nsearchives.nseindia.in/content
+ /circulars/CMTR59124.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2024-11-01.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20241101T180000
+DTEND;TZID=Asia/Kolkata:20241101T190000
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 17:45-18:00\, normal market 18:00
+ -19:00 IST. Source: NSE/CMTR/64628 https://nsearchives.nseindia.in/content
+ /circulars/CMTR64628.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2025-10-21.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20251021T134500
+DTEND;TZID=Asia/Kolkata:20251021T144500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 13:30-13:45\, normal market 13:45
+ -14:45 IST. Source: NSE/CMTR/70319 https://nsearchives.nseindia.in/content
+ /circulars/CMTR70319.pdf. Afternoon session
+END:VEVENT
+BEGIN:VEVENT
+UID:nse-muhurat-2026-11-08.open-data.tietiy.in
+DTSTAMP:20261207T194853Z
+DTSTART;TZID=Asia/Kolkata:20261108T142000
+DTEND;TZID=Asia/Kolkata:20261108T151500
+SUMMARY:NSE Muhurat trading session
+DESCRIPTION:NSE Muhurat trading. Pre-open 14:05-14:20\, normal market 14:20
+ -15:15 IST. Source: NSE/CMTR/76941 https://nsearchives.nseindia.in/content
+ /circulars/CMTR76941.pdf. Afternoon session\; 15:15 is the normal-market c
+ lose for securities in the closing auction session\, other securities clos
+ ed at 15:30
+END:VEVENT
+END:VCALENDAR

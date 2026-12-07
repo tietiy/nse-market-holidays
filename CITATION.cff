@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "NSE market holidays (2016-2026), with Muhurat sessions"
+authors:
+  - family-names: Lalwani
+    given-names: Abhishek
+    affiliation: tietiy.in
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/tietiy/nse-market-holidays"
+url: "https://tietiy.in/nse-holidays-2026/"
+date-released: 2026-12-08
+keywords: [NSE, India, stock market, trading holidays, Muhurat trading, calendar, open data]
