@@ -1,0 +1,376 @@
+{
+ "profile": "tabular-data-package",
+ "name": "tietiy-nse-market-holidays",
+ "id": "https://tietiy.in/data/open/tietiy-nse-market-holidays/",
+ "title": "NSE market holidays",
+ "description": "Every NSE trading holiday since 2016, each row linked to the NSE circular that declared it, plus the Diwali Muhurat trading sessions and the special weekend sessions, as CSV, JSON and a subscribable ICS calendar. A new year is added once NSE's holiday circular and BSE's notice agree.",
+ "version": "2.0.0",
+ "homepage": "https://tietiy.in/data/open/tietiy-nse-market-holidays/",
+ "keywords": [
+  "NSE",
+  "India",
+  "stock market",
+  "trading holidays",
+  "Muhurat trading",
+  "calendar",
+  "open data"
+ ],
+ "created": "2026-12-08",
+ "modified": "2026-12-20",
+ "temporalCoverage": "2016-01-01/2026-12-25",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Data: tietiy.in (https://tietiy.in/data/open/tietiy-nse-market-holidays/)",
+ "contributors": [
+  {
+   "title": "Abhishek Lalwani",
+   "role": "author",
+   "organization": "tietiy.in",
+   "path": "https://tietiy.in/authors/abhishek/"
+  },
+  {
+   "title": "tietiy.in",
+   "role": "publisher",
+   "path": "https://tietiy.in/"
+  }
+ ],
+ "sources": [
+  {
+   "title": "NSE trading-holiday circulars (capital market segment)",
+   "path": "https://nsearchives.nseindia.in/content/circulars/CMTRnnnnn.pdf"
+  },
+  {
+   "title": "BSE trading-holiday notice (cross-check)",
+   "path": "https://www.bseindia.com/markets/MarketInfo/NoticesCirculars.aspx"
+  }
+ ],
+ "resources": [
+  {
+   "name": "nse_trading_holidays",
+   "path": "data/nse_trading_holidays.csv",
+   "title": "Trading holidays",
+   "description": "One row per NSE trading holiday, with its circular.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 42019,
+   "hash": "sha256:9f38173ecefb2856ced4a03f160a063bbf689bf45e4e325d91c89d44ec8d902c",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "holiday date"
+     },
+     {
+      "name": "weekday",
+      "type": "string",
+      "description": "day name"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "calendar year"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "holiday name as written in the NSE circular"
+     },
+     {
+      "name": "on_weekend",
+      "type": "string",
+      "description": "yes if the holiday falls on a Saturday or Sunday, else no"
+     },
+     {
+      "name": "source_circular",
+      "type": "string",
+      "description": "NSE circular reference, e.g. NSE/CMTR/71775"
+     },
+     {
+      "name": "circular_date",
+      "type": "date",
+      "description": "date of that circular"
+     },
+     {
+      "name": "circular_url",
+      "type": "string",
+      "description": "link to the circular on NSE's archive"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Muhurat evenings, dates added or moved later in the year"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {date}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-market-holidays"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "nse_trading_holidays",
+   "path": "data/nse_trading_holidays.json",
+   "title": "Trading holidays (JSON)",
+   "description": "The same rows as JSON, under `records`, with the source, licence and citation at the top.",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "bytes": 73206,
+   "hash": "sha256:66bb4c165cd6b9c22199191d1504799716efd213119e8780478e2903cbcb284d",
+   "profile": "data-resource"
+  },
+  {
+   "name": "muhurat_sessions",
+   "path": "data/muhurat_sessions.csv",
+   "title": "Muhurat sessions",
+   "description": "Diwali Muhurat trading sessions with their times (IST).",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2919,
+   "hash": "sha256:e26cbe7c4339156d5799636fb2bbd8bf1b0b1ef216987181f561438b08f09335",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "session date"
+     },
+     {
+      "name": "weekday",
+      "type": "string",
+      "description": "day name"
+     },
+     {
+      "name": "exchange",
+      "type": "string",
+      "description": "NSE"
+     },
+     {
+      "name": "segment",
+      "type": "string",
+      "description": "market segment"
+     },
+     {
+      "name": "pre_open_start",
+      "type": "string",
+      "description": "pre-open start",
+      "unit": "HH:MM IST"
+     },
+     {
+      "name": "pre_open_end",
+      "type": "string",
+      "description": "pre-open end",
+      "unit": "HH:MM IST"
+     },
+     {
+      "name": "normal_market_start",
+      "type": "string",
+      "description": "normal market start",
+      "unit": "HH:MM IST"
+     },
+     {
+      "name": "normal_market_end",
+      "type": "string",
+      "description": "normal market end",
+      "unit": "HH:MM IST"
+     },
+     {
+      "name": "timezone",
+      "type": "string",
+      "description": "Asia/Kolkata"
+     },
+     {
+      "name": "source_circular",
+      "type": "string",
+      "description": "NSE circular reference"
+     },
+     {
+      "name": "circular_date",
+      "type": "date",
+      "description": "date of that circular"
+     },
+     {
+      "name": "circular_url",
+      "type": "string",
+      "description": "link to the circular"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "special cases"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {date}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-market-holidays"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "special_weekend_sessions",
+   "path": "data/special_weekend_sessions.csv",
+   "title": "Special weekend sessions",
+   "description": "Saturday or Sunday live sessions that were not Muhurat (Budget days, special sessions).",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1853,
+   "hash": "sha256:d5950f8a54f7d5ba34bfe250cb20a9213699f552cf5e7da97447cefbfb66a5c9",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "session date"
+     },
+     {
+      "name": "weekday",
+      "type": "string",
+      "description": "day name"
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "description": "why NSE held the session"
+     },
+     {
+      "name": "normal_market_start",
+      "type": "string",
+      "description": "normal market start",
+      "unit": "HH:MM IST"
+     },
+     {
+      "name": "normal_market_end",
+      "type": "string",
+      "description": "normal market end",
+      "unit": "HH:MM IST"
+     },
+     {
+      "name": "timezone",
+      "type": "string",
+      "description": "Asia/Kolkata"
+     },
+     {
+      "name": "source_circular",
+      "type": "string",
+      "description": "NSE circular reference"
+     },
+     {
+      "name": "circular_date",
+      "type": "date",
+      "description": "date of that circular"
+     },
+     {
+      "name": "circular_url",
+      "type": "string",
+      "description": "link to the circular"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "special cases"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {date}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-market-holidays"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "nse_trading_holidays",
+   "path": "nse_trading_holidays.ics",
+   "title": "Calendar file (ICS)",
+   "description": "All holidays as all-day events plus the Muhurat sessions as timed events (IST); subscribe in any calendar app.",
+   "format": "ics",
+   "mediatype": "text/calendar",
+   "encoding": "utf-8",
+   "bytes": 89400,
+   "hash": "sha256:938f34cbde822dc1f72f803601a2a6de45c842b79372bd896e83bf5995fe64d2",
+   "profile": "data-resource"
+  }
+ ]
+}
