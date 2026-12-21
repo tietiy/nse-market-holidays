@@ -8,6 +8,10 @@ authors:
     affiliation: "tietiy.in"
 version: "2.0.0"
 date-released: "2026-12-19"
+doi: "10.5281/zenodo.25441123"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25441123"
 license: CC-BY-4.0
 repository-code: "https://github.com/tietiy/nse-market-holidays"
 url: "https://tietiy.in/data/open/tietiy-nse-market-holidays/"

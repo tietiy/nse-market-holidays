@@ -1,7 +1,7 @@
 {
  "profile": "tabular-data-package",
  "name": "tietiy-nse-market-holidays",
- "id": "https://tietiy.in/data/open/tietiy-nse-market-holidays/",
+ "id": "https://doi.org/10.5281/zenodo.25441123",
  "title": "NSE market holidays",
  "description": "Every NSE trading holiday since 2016, each row linked to the NSE circular that declared it, plus the Diwali Muhurat trading sessions and the special weekend sessions, as CSV, JSON and a subscribable ICS calendar. A new year is added once NSE's holiday circular and BSE's notice agree.",
  "version": "2.0.0",
@@ -147,8 +147,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "bytes": 73206,
-   "hash": "sha256:66bb4c165cd6b9c22199191d1504799716efd213119e8780478e2903cbcb284d",
+   "bytes": 73246,
+   "hash": "sha256:88a2157c8eace452438903cb3cefe9d149ed69a0cfde87c6ea95a0657f578e70",
    "profile": "data-resource"
   },
   {
@@ -372,5 +372,6 @@
    "hash": "sha256:938f34cbde822dc1f72f803601a2a6de45c842b79372bd896e83bf5995fe64d2",
    "profile": "data-resource"
   }
- ]
+ ],
+ "doi": "10.5281/zenodo.25441123"
 }

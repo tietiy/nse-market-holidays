@@ -5,7 +5,7 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "attribution": "Data: tietiy.in (https://tietiy.in/data/open/tietiy-nse-market-holidays/)",
- "cite": "Lalwani, Abhishek (tietiy.in). NSE market holidays (version 2.0.0) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-market-holidays/. Licence CC BY 4.0. Data: tietiy.in.",
+ "cite": "Lalwani, Abhishek (tietiy.in). NSE market holidays (version 2.0.0) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-market-holidays/. https://doi.org/10.5281/zenodo.25441123 Licence CC BY 4.0. Data: tietiy.in.",
  "dataset": "tietiy-nse-market-holidays",
  "version": "2.0.0",
  "data_till": "2026-12-25",
