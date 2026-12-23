@@ -4,7 +4,7 @@
  "id": "https://doi.org/10.5281/zenodo.25441123",
  "title": "NSE market holidays",
  "description": "Every NSE trading holiday since 2016, each row linked to the NSE circular that declared it, plus the Diwali Muhurat trading sessions and the special weekend sessions, as CSV, JSON and a subscribable ICS calendar. A new year is added once NSE's holiday circular and BSE's notice agree.",
- "version": "2.0.0",
+ "version": "2.0.1",
  "homepage": "https://tietiy.in/data/open/tietiy-nse-market-holidays/",
  "keywords": [
   "NSE",
@@ -16,8 +16,8 @@
   "open data"
  ],
  "created": "2026-12-08",
- "modified": "2026-12-20",
- "temporalCoverage": "2016-01-01/2026-12-25",
+ "modified": "2026-12-23",
+ "temporalCoverage": "2016-01-01/2027-12-25",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -58,8 +58,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 42019,
-   "hash": "sha256:9f38173ecefb2856ced4a03f160a063bbf689bf45e4e325d91c89d44ec8d902c",
+   "bytes": 45702,
+   "hash": "sha256:a7fe2d3686b3a6f6fecee6fa35035fcd35b8c655d99cf5d85f595a4d6f798461",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -147,8 +147,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "bytes": 73246,
-   "hash": "sha256:88a2157c8eace452438903cb3cefe9d149ed69a0cfde87c6ea95a0657f578e70",
+   "bytes": 79684,
+   "hash": "sha256:d155cb90dc30879bb0232860bb8853f7ac1dc0860644330f3627b5d0ef1434ff",
    "profile": "data-resource"
   },
   {
@@ -368,8 +368,8 @@
    "format": "ics",
    "mediatype": "text/calendar",
    "encoding": "utf-8",
-   "bytes": 89400,
-   "hash": "sha256:938f34cbde822dc1f72f803601a2a6de45c842b79372bd896e83bf5995fe64d2",
+   "bytes": 96870,
+   "hash": "sha256:a86114b1a8b12c557fa33564230bde77c491783423cb228cdffe03920500a89e",
    "profile": "data-resource"
   }
  ],

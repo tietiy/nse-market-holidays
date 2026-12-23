@@ -6,7 +6,8 @@ authors:
   - family-names: "Lalwani"
     given-names: "Abhishek"
     affiliation: "tietiy.in"
-version: "2.0.0"
+    orcid: "https://orcid.org/0009-0006-6231-4680"
+version: "2.0.1"
 date-released: "2026-12-19"
 doi: "10.5281/zenodo.25441123"
 identifiers:

@@ -211,3 +211,22 @@ date,weekday,year,description,on_weekend,source_circular,circular_date,circular_
 2026-11-10,Tuesday,2026,Diwali-Balipratipada,no,NSE/CMTR/71775,2025-12-12,https://nsearchives.nseindia.in/content/circulars/CMTR71775.pdf,,2026-11-10,tietiy.in/data/open/tietiy-nse-market-holidays
 2026-11-24,Tuesday,2026,Prakash Gurpurb Sri Guru Nanak Dev,no,NSE/CMTR/71775,2025-12-12,https://nsearchives.nseindia.in/content/circulars/CMTR71775.pdf,,2026-11-24,tietiy.in/data/open/tietiy-nse-market-holidays
 2026-12-25,Friday,2026,Christmas,no,NSE/CMTR/71775,2025-12-12,https://nsearchives.nseindia.in/content/circulars/CMTR71775.pdf,,2026-12-25,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-01-26,Tuesday,2027,Republic Day,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-01-26,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-03-06,Saturday,2027,Mahashivratri,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-03-06,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-03-10,Wednesday,2027,Id-Ul-Fitr (Ramadan Eid),no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-03-10,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-03-22,Monday,2027,Holi,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-03-22,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-03-26,Friday,2027,Good Friday,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-03-26,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-04-14,Wednesday,2027,Dr. Baba Saheb Ambedkar Jayanti,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-04-14,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-04-15,Thursday,2027,Shri Ram Navami,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-04-15,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-04-19,Monday,2027,Shri Mahavir Jayanti,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-04-19,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-05-01,Saturday,2027,Maharashtra Day,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-05-01,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-05-17,Monday,2027,Bakri Id,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-05-17,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-06-16,Wednesday,2027,Muharram,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-06-16,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-08-15,Sunday,2027,Independence Day,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-08-15,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-09-04,Saturday,2027,Ganesh Chaturthi,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-09-04,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-10-02,Saturday,2027,Mahatma Gandhi Jayanti,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-10-02,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-10-09,Saturday,2027,Dussehra,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-10-09,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-10-29,Friday,2027,Diwali Laxmi Pujan,no,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-10-29,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-10-30,Saturday,2027,Diwali-Balipratipada,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-10-30,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-11-14,Sunday,2027,Prakash Gurpurb Sri Guru Nanak Dev,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-11-14,tietiy.in/data/open/tietiy-nse-market-holidays
+2027-12-25,Saturday,2027,Christmas,yes,NSE/CMTR/78111,2026-12-22,https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf,,2027-12-25,tietiy.in/data/open/tietiy-nse-market-holidays
